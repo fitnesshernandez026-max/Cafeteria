@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "pryCafeteria1": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
